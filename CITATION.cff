@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this dataset or software, please cite it as below."
 title: "Olympic LOD: Tokyo 2020 Olympic Games as 5-star Linked Open Data"
 type: dataset
-version: 1.0.0
-date-released: 2026-11-25
-doi: 10.5281/zenodo.24543242
+version: 1.0.1
+date-released: 2026-12-02
+doi: 10.5281/zenodo.24757090
 authors:
   - family-names: Edim
     given-names: Daniel Samuel

@@ -1,7 +1,7 @@
 # Olympic LOD — Tokyo 2020 Olympic Games as 5-star Linked Open Data
 
 **Authors:** Daniel Samuel Edim (up202400301, <up202400301@edu.fe.up.pt>) · Ahmad Imran (up202403072, <up202403072@edu.fe.up.pt>) — Faculty of Engineering, University of Porto
-**Release:** 1.0.0 (25 Nov 2026) · **DOI:** [10.5281/zenodo.24543242](https://doi.org/10.5281/zenodo.24543242) (all versions: [10.5281/zenodo.24543241](https://doi.org/10.5281/zenodo.24543241))
+**Release:** 1.0.0 (25 Nov 2026) · **DOI:** [10.5281/zenodo.24757090](https://doi.org/10.5281/zenodo.24757090), Zenodo version 1.0.1 (2 Dec 2026) (all versions: [10.5281/zenodo.24543241](https://doi.org/10.5281/zenodo.24543241))
 
 The Kaggle *Tokyo 2020 Olympic Summer Games* dataset is five CSV files with no identifiers and no
 links, so it is worth 3 stars at most on the 5-star Open Data scale. This project turns it into
@@ -137,7 +137,7 @@ Run it again only to refresh the links, and commit the new snapshot on purpose.
 ```bash
 make setup           # create .venv and install the pinned dependencies
 make run             # rebuild data/rdf/ in about 10 s; fails on any SHACL violation
-make test            # run the 116 tests
+make test            # run the 117 tests
 make check           # before a release: run + test + check that data/rdf/ matches the last commit
 make fetch-wikidata  # refresh the Wikidata snapshot (network), then run make check
 make clean           # remove caches (make distclean also removes .venv)
@@ -198,11 +198,14 @@ w3id/            the w3id.org registration: redirects to GitHub Pages (see Relea
    Don't create a new release just for that: it would mint a new version DOI.
 6. Register `w3id.org/olympic-lod`, so the IRIs resolve. Done for v1.0.0:
    [perma-id/w3id.org#7303](https://github.com/perma-id/w3id.org/pull/7303) adds `ids/olympic-lod/` with the
-   files in `w3id/olympic-lod/`.
-   - Once it is merged, test it: `curl -sI https://w3id.org/olympic-lod/ontology` should answer `303`, with a
+   files in `w3id/olympic-lod/`. It was merged on 2026-11-26.
+   - To test it: `curl -sI https://w3id.org/olympic-lod/ontology` should answer `303`, with a
      `Location` on GitHub Pages.
    - To change a redirect later, edit `w3id/olympic-lod/`, then open a new pull request to `perma-id/w3id.org`
      with the same files in `ids/olympic-lod/`.
+7. Publish the 5-star data as a file of its own. Done on 2026-12-02: Zenodo version 1.0.1
+   ([10.5281/zenodo.24757090](https://doi.org/10.5281/zenodo.24757090)) adds `tokyo2020.ttl` next to the
+   v1.0.0 release archive, so the data can be downloaded and cited without the project. Cite this version DOI.
 
 ## Licence
 
